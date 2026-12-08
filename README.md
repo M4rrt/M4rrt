@@ -12,7 +12,7 @@
 
 ##### I'm reading:
 
-📕 Software architecture the hard parts
+📕 Scrum: The Art of Doing Twice the Work in Half the Time
 
 <!--
 **M4rrt/M4rrt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
